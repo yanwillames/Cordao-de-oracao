@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Peça — Cordão de Oração</title>
+  <meta id="meta-desc" name="description" content="Arte sacra feita à mão — Cordão de Oração.">
+  <meta id="og-title" property="og:title" content="Cordão de Oração">
+  <meta id="og-img" property="og:image" content="/imagens/logo.png">
+  <link rel="icon" type="image/png" href="/imagens/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <script src="tema.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="extra.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="/" aria-label="Cordão de Oração — início">
+      <img src="/imagens/logo.png" alt="" width="64" height="64">
+      <span>Cordão de Oração</span>
+    </a>
+    <div class="nav-acoes"><a class="icone-btn" href="/">Voltar à loja</a><a class="icone-btn" href="encomenda.html">Sob encomenda</a><a class="icone-btn" href="/?carrinho=1">Carrinho <span id="contador">0</span></a></div>
+  </header>
+  <main class="pagina">
+    <p id="status" role="status">Carregando...</p>
+    <article id="produto" hidden>
+      <div class="produto-layout">
+        <div id="foto" class="produto-foto"></div>
+        <div class="produto-info">
+          <p id="p-selo" class="selo"></p>
+          <h1 id="p-nome"></h1>
+          <p id="p-preco" class="preco"></p>
+          <p id="p-desc"></p>
+          <dl>
+            <dt>Categoria</dt><dd id="p-categoria"></dd>
+            <dt>Tradição</dt><dd id="p-tradicao"></dd>
+            <dt>Material</dt><dd id="p-material"></dd>
+            <dt>Disponibilidade</dt><dd id="p-disp"></dd>
+            <dt>Prazo</dt><dd id="p-prazo"></dd>
+          </dl>
+          <div class="produto-acoes">
+            <label>Quantidade <input id="qtd" type="number" min="1" step="1" value="1"></label>
+            <button id="adicionar" class="btn-cta" type="button">Adicionar ao Carrinho</button>
+          </div>
+          <p id="msg" class="ok" role="status"></p>
+          <p class="meta">Quer algo diferente? <a href="encomenda.html">Encomende uma peça personalizada</a>.</p>
+        </div>
+      </div>
+      <section id="rel-secao" hidden>
+        <h2>Peças relacionadas</h2>
+        <div id="relacionados" class="relacionados"></div>
+      </section>
+    </article>
+  </main>
+  <footer class="rodape">
+    <p>© 2026 Cordão de Oração · <a href="politica.html">Política de Privacidade</a> · <a href="termos.html">Termos de Uso</a> · <a href="ajuda.html">Ajuda e Trocas</a></p>
+  </footer>
+  <a class="whatsapp" href="#" target="_blank" rel="noopener noreferrer" aria-label="Atendimento por WhatsApp">WhatsApp</a>
+  <script src="api.js"></script>
+  <script src="produto.js"></script>
+</body>
+</html>

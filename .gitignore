@@ -1,0 +1,6 @@
+node_modules/
+.env
+data/uploads/
+data/pedidos.json
+data/*.tmp
+data/encomendas.json

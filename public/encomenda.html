@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Encomenda personalizada — Cordão de Oração</title>
+  <link rel="icon" type="image/png" href="/imagens/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <script src="tema.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="extra.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="/" aria-label="Cordão de Oração — início">
+      <img src="/imagens/logo.png" alt="" width="64" height="64">
+      <span>Cordão de Oração</span>
+    </a>
+    <div class="nav-acoes"><a class="icone-btn" href="/">Voltar à loja</a><a class="icone-btn" href="conta.html">Minha conta</a></div>
+  </header>
+
+  <main class="pagina">
+    <h1>Encomenda personalizada</h1>
+    <p>Terços, rosários, komboskini, chotki e cordões de oração feitos sob medida. Conte o que você quer: a loja envia um orçamento com valor e prazo de entrega, e você aprova em <strong>Minha conta</strong>.</p>
+
+    <section id="area-form">
+      <p id="aviso-login" class="aviso" hidden>Você pode preencher agora. Ao enviar, pediremos que entre na sua conta (ou crie uma) e traremos você de volta com tudo preenchido.</p>
+      <form id="form-encomenda" class="form caixa">
+        <div class="duas">
+          <label>Tipo de peça <select id="e-tipo" required></select></label>
+          <label>Tradição (Igreja sui iuris) <select id="e-tradicao" required></select></label>
+        </div>
+        <div class="duas">
+          <label>Quantidade <input id="e-quantidade" type="number" min="1" max="100" step="1" value="1" required></label>
+          <label>Nº de nós/contas (opcional) <input id="e-nos" type="number" min="1" max="500" step="1" placeholder="ex.: 33, 50, 100"></label>
+        </div>
+        <div class="duas">
+          <label>Material (opcional) <input id="e-material" maxlength="80" placeholder="ex.: lã, madeira de oliveira, ônix"></label>
+          <label>Cor (opcional) <input id="e-cor" maxlength="60" placeholder="ex.: preto, azul, vinho"></label>
+        </div>
+        <label>Cruz ou medalha (opcional) <input id="e-cruz" maxlength="80" placeholder="ex.: cruz ortodoxa, crucifixo de metal"></label>
+        <label>Descreva sua encomenda <textarea id="e-descricao" maxlength="1000" required placeholder="Conte como você imagina a peça, para quem é, prazo desejado..."></textarea></label>
+        <div class="duas">
+          <label>CEP de entrega <input id="e-cep" maxlength="9" inputmode="numeric" required placeholder="somente números"></label>
+          <label>Telefone com DDD <input id="e-telefone" maxlength="15" inputmode="tel" required autocomplete="tel"></label>
+        </div>
+        <button class="btn-cta" type="submit">Enviar pedido de orçamento</button>
+        <p id="msg-encomenda" class="erro" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>© 2026 Cordão de Oração · <a href="politica.html">Política de Privacidade</a> · <a href="termos.html">Termos de Uso</a> · <a href="ajuda.html">Ajuda e Trocas</a></p>
+  </footer>
+
+  <script src="api.js"></script>
+  <script src="encomenda.js"></script>
+</body>
+</html>

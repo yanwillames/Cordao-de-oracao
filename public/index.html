@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cordão de Oração — Arte Sacra Católica</title>
+  <meta name="description" content="Ícones, terços, komboskini, novenas e livros para católicos romanos e fiéis das Igrejas sui iuris.">
+  <meta name="description" content="Terços, rosários, komboskini, ícones e imagens sacras feitos à mão, para católicos latinos e das Igrejas orientais sui iuris. Encomendas personalizadas e entrega para todo o Brasil.">
+  <meta property="og:title" content="Cordão de Oração — Arte Sacra Católica">
+  <meta property="og:description" content="Peças para a oração e a contemplação, feitas à mão segundo cada tradição.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/imagens/logo.png">
+  <link rel="icon" type="image/png" href="/imagens/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <script src="tema.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="extra.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="/" aria-label="Cordão de Oração — início">
+      <img src="/imagens/logo.png" alt="" width="64" height="64">
+      <span>Cordão de Oração</span>
+    </a>
+    <nav id="menu" class="menu" aria-label="Categorias"></nav>
+    <div class="nav-acoes">
+      <input id="busca" type="search" placeholder="Buscar peça..." aria-label="Buscar peça" maxlength="60">
+      <a class="icone-btn" href="encomenda.html">Sob encomenda</a>
+      <a id="link-conta" class="icone-btn" href="conta.html">Entrar</a>
+      <button id="btn-carrinho" class="icone-btn" aria-label="Abrir carrinho">Carrinho <span id="contador">0</span></button>
+    </div>
+  </header>
+
+  <main id="topo">
+    <section class="hero">
+      <div class="hero-conteudo">
+        <p class="eyebrow">Igreja Latina · Igrejas Orientais Católicas sui iuris</p>
+        <h1>Arte Sacra Feita para a Eternidade</h1>
+        <p class="sub">Peças para a oração e a contemplação, de católicos romanos e de fiéis das Igrejas sui iuris, feitas à mão segundo cada tradição.</p>
+        <a class="btn-cta" href="#vitrine">Explorar Coleção</a>
+        <a class="btn-sec" href="encomenda.html">Encomendar peça personalizada</a>
+      </div>
+    </section>
+
+    <section id="vitrine" class="secao">
+      <h2>Coleção</h2>
+      <div class="filtro-vitrine">
+        <div class="filtro-grupo">
+          <span class="filtro-titulo">Escolha uma categoria</span>
+          <div id="atalhos-categoria" class="atalhos-filtro" role="group" aria-label="Filtrar por categoria"></div>
+        </div>
+        <div class="filtro-grupo">
+          <span class="filtro-titulo">Faixa de preço</span>
+          <div id="atalhos-preco" class="atalhos-filtro" role="group" aria-label="Filtrar por faixa de preço"></div>
+        </div>
+      </div>
+      <div class="filtros">
+        <label>Tradição
+          <select id="filtro-tradicao"><option value="">Todas</option></select>
+        </label>
+        <label>Ordenar por
+          <select id="ordenar">
+            <option value="">Destaques</option>
+            <option value="menor">Menor preço</option>
+            <option value="maior">Maior preço</option>
+            <option value="nome">Nome (A–Z)</option>
+            <option value="novos">Mais recentes</option>
+          </select>
+        </label>
+        <label class="check"><input id="so-disponiveis" type="checkbox"> Só disponíveis</label>
+      </div>
+      <p id="status" role="status"></p>
+      <div id="grade" class="grade"></div>
+    </section>
+
+    <section id="manifesto" class="secao manifesto">
+      <h2>Memento Mori</h2>
+      <p class="cormorant">A Igreja respira com dois pulmões: o Ocidente e o Oriente. Cada ícone, terço e cordão aqui reunido nasce da oração e da paciência do ofício, e lembra que o tempo é breve e a eternidade é a nossa pátria.</p>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>© 2026 Cordão de Oração · <a href="politica.html">Política de Privacidade</a> · <a href="termos.html">Termos de Uso</a> · <a href="ajuda.html">Ajuda e Trocas</a> · Pagamento seguro pelo Mercado Pago (Pix e cartão) · LGPD</p>
+  </footer>
+
+  <aside id="drawer" class="drawer" aria-hidden="true" aria-label="Carrinho">
+    <div class="drawer-topo">
+      <h3>Seu Carrinho</h3>
+      <button id="fechar-carrinho" class="icone-btn" aria-label="Fechar carrinho">✕</button>
+    </div>
+    <ul id="itens" class="itens"></ul>
+    <div class="drawer-campos">
+      <input id="cupom" placeholder="Cupom de desconto" maxlength="20">
+      <input id="cep" placeholder="CEP (somente números)" maxlength="9" inputmode="numeric">
+      <button id="calcular" class="btn-sec">Calcular</button>
+    </div>
+    <dl id="resumo" class="resumo"></dl>
+    <p id="msg-carrinho" class="aviso" role="status"></p>
+    <button id="finalizar" class="btn-cta">Finalizar compra</button>
+
+    <form id="form-entrega" class="form" hidden>
+      <h4>Entrega</h4>
+      <input id="end-nome" placeholder="Nome de quem recebe" maxlength="100" required autocomplete="name">
+      <input id="end-telefone" placeholder="Telefone com DDD" maxlength="15" inputmode="tel" required autocomplete="tel">
+      <input id="end-rua" placeholder="Rua" maxlength="120" required autocomplete="address-line1">
+      <div class="duas">
+        <input id="end-numero" placeholder="Número" maxlength="15" required>
+        <input id="end-complemento" placeholder="Complemento" maxlength="60">
+      </div>
+      <input id="end-bairro" placeholder="Bairro" maxlength="80" required>
+      <div class="duas">
+        <input id="end-cidade" placeholder="Cidade" maxlength="80" required autocomplete="address-level2">
+        <input id="end-uf" placeholder="UF" maxlength="2" required autocomplete="address-level1">
+      </div>
+      <p class="aviso">O CEP usado é o informado acima. Você será levado ao Mercado Pago para pagar com Pix ou cartão.</p>
+      <button type="submit" class="btn-cta">Pagar com Mercado Pago</button>
+    </form>
+  </aside>
+  <div id="veu" class="veu" hidden></div>
+
+  <div id="cookies" class="cookies" hidden>
+    <p>Usamos apenas cookies essenciais (sessão e segurança), conforme a <a href="politica.html">Política de Privacidade</a>.</p>
+    <button id="aceitar-cookies" class="btn-sec">Entendi</button>
+  </div>
+
+  <a class="whatsapp" href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer" aria-label="Atendimento por WhatsApp">WhatsApp</a>
+
+  <script src="api.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

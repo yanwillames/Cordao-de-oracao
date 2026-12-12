@@ -1,0 +1,8 @@
+node_modules
+.env
+.git
+data/uploads
+data/pedidos.json
+data/encomendas.json
+prints
+*.md

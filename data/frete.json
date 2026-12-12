@@ -1,0 +1,11 @@
+{
+  "gratisAcimaDe": 400,
+  "valorPadrao": 24.9,
+  "porPrimeiroDigitoCep": {},
+  "prazoPadraoDias": 7,
+  "prazoPorPrimeiroDigitoCep": {
+    "5": 3,
+    "4": 5,
+    "6": 5
+  }
+}

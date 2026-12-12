@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Minha conta — Cordão de Oração</title>
+  <link rel="icon" type="image/png" href="/imagens/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <script src="tema.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="extra.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="/" aria-label="Cordão de Oração — início">
+      <img src="/imagens/logo.png" alt="" width="64" height="64">
+      <span>Cordão de Oração</span>
+    </a>
+    <div class="nav-acoes"><a class="icone-btn" href="/">Voltar à loja</a></div>
+  </header>
+
+  <main class="pagina">
+    <h1>Minha conta</h1>
+
+    <section id="visitante" hidden>
+      <div class="abas">
+        <button id="aba-login" class="ativa" type="button">Entrar</button>
+        <button id="aba-cadastro" type="button">Criar conta</button>
+      </div>
+
+      <form id="form-login" class="form caixa">
+        <label>E-mail <input id="login-email" type="email" maxlength="120" required autocomplete="email"></label>
+        <label>Senha <input id="login-senha" type="password" maxlength="200" required autocomplete="current-password"></label>
+        <button class="btn-cta" type="submit">Entrar</button>
+      </form>
+
+      <form id="form-cadastro" class="form caixa" hidden>
+        <label>Nome completo <input id="cad-nome" maxlength="100" required autocomplete="name"></label>
+        <label>E-mail <input id="cad-email" type="email" maxlength="120" required autocomplete="email"></label>
+        <label>Senha (mínimo 6 caracteres) <input id="cad-senha" type="password" minlength="6" maxlength="200" required autocomplete="new-password"></label>
+        <label class="check">
+          <input id="cad-aceite" type="checkbox" required>
+          <span>Li e aceito a <a href="politica.html" target="_blank" rel="noopener">Política de Privacidade</a> e os <a href="termos.html" target="_blank" rel="noopener">Termos de Uso</a>.</span>
+        </label>
+        <button class="btn-cta" type="submit">Criar conta</button>
+      </form>
+      <p id="msg-visitante" class="erro" role="status"></p>
+    </section>
+
+    <section id="logado" hidden>
+      <div class="caixa">
+        <p>Olá, <strong id="nome-usuario"></strong> (<span id="email-usuario"></span>)</p>
+        <div class="acoes">
+          <a id="link-admin" class="btn-sec" href="admin.html" hidden>Painel da loja</a>
+          <button id="sair" class="btn-sec" type="button">Sair</button>
+        </div>
+      </div>
+
+      <h2>Meus pedidos</h2>
+      <p id="aviso-pedido" class="ok" role="status"></p>
+      <div id="pedidos"></div>
+
+      <h2>Minhas encomendas personalizadas</h2>
+      <p class="meta"><a href="encomenda.html">+ Nova encomenda (terço, cordão de oração, etc.)</a></p>
+      <div id="encomendas"></div>
+
+      <h2>Excluir minha conta (LGPD)</h2>
+      <form id="form-excluir" class="form caixa">
+        <p class="aviso">Seus dados pessoais e endereços serão removidos. Esta ação não pode ser desfeita.</p>
+        <label>Confirme sua senha <input id="excluir-senha" type="password" maxlength="200" required autocomplete="current-password"></label>
+        <button class="btn-perigo" type="submit">Excluir minha conta</button>
+        <p id="msg-excluir" class="erro" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>© 2026 Cordão de Oração · <a href="politica.html">Política de Privacidade</a> · <a href="termos.html">Termos de Uso</a> · <a href="ajuda.html">Ajuda e Trocas</a></p>
+  </footer>
+
+  <script src="api.js"></script>
+  <script src="conta.js"></script>
+</body>
+</html>

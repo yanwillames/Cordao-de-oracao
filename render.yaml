@@ -1,0 +1,38 @@
+# Publicação no Render (render.com) com disco persistente para produtos, usuários, pedidos e fotos.
+services:
+  - type: web
+    name: cordao-de-oracao
+    runtime: node
+    plan: starter            # disco persistente exige plano pago; no plano gratuito os dados somem a cada deploy
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /saude
+    disk:
+      name: dados-da-loja
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATA_DIR
+        value: /var/data
+      - key: CATALOGO_VAZIO
+        value: "true"
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: BASE_URL
+        sync: false          # preencha com o endereço https que o Render der à loja
+      - key: NOME_GRUPO
+        value: Cordão de Oração
+      - key: NOME_LOJA
+        value: Cordão de Oração
+      - key: WHATSAPP
+        sync: false
+      - key: EMAIL_CONTATO
+        sync: false
+      - key: RAZAO_SOCIAL
+        sync: false
+      - key: CNPJ_CPF
+        sync: false
+      - key: MP_ACCESS_TOKEN
+        sync: false

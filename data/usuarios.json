@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "nome": "Yan Willames Ferreira de Morais",
+    "email": "yanwillames02@gmail.com",
+    "senha": "f55be0c21f12e7269bbb857cbe8c4a79:3d78b40b691925616666ef0e5e7d44578ccdbc3f519256ef5f0e9382e447bcc6943006fff703c599ae3717aa6182f1a05ab2cb08f96020e0db1c464732f778d7",
+    "papel": "admin",
+    "aceitouPoliticaEm": null
+  },
+  {
+    "id": 2,
+    "nome": "Miguel Lucas Luna de Souza Silva",
+    "email": "miguel.luna@aluno.uepb.edu.br",
+    "senha": "ff4ed504311929184aad012ef607ceb2:c79dab0b61c4e42cd4ea74fbdb22b32b9bf4e2e105fa0a6bfd132af697de96faf01598070e5a6d7f6740941741d2357fc44da1f072e8554a6a51a26a33c01c6f",
+    "papel": "cliente",
+    "aceitouPoliticaEm": null
+  },
+  {
+    "id": 3,
+    "nome": "Rayanne Maria Sales dos Santos",
+    "email": "sales.s@aluno.uepb.edu.br",
+    "senha": "ec1235ae7632176d4d23c68da10d85ce:37fb6c85cae8f6c9d925cbdd4d20bc1fd4595c4d0a8c33fdcac17d8d4c4e3297d54c9e2edcbc2607a6e13428e5403e183651b1d1ecafb61ec19ff7330515cc6d",
+    "papel": "cliente",
+    "aceitouPoliticaEm": null
+  },
+  {
+    "id": 4,
+    "nome": "Davi Brito Barros",
+    "email": "brito.davi@aluno.uepb.edu.br",
+    "senha": "7a44112b44376615599bcf46b8bf90b0:a9bcbbe679db60d981c103b0195d9676036e4a49fd99392f9f500f6de8b9ff4e0b746422aaa46db83405edd827c1aedf3cbd70224e9230978fd254aefe7c4aad",
+    "papel": "cliente",
+    "aceitouPoliticaEm": null
+  },
+  {
+    "id": 5,
+    "nome": "Yasmin Henrique dos Santos",
+    "email": "yasmin.henrique@aluno.uepb.edu.br",
+    "senha": "6f789f9eecc60833e195e78648da1999:89eb1c6504d72be3650bb2fef04a2cdccedc1899bba23b6319defc046e3b78edf155f68e15770d5cbd94aea465f58ac26f3f375f72caf7f71e725bdb1a3b8380",
+    "papel": "cliente",
+    "aceitouPoliticaEm": null
+  },
+  {
+    "id": 6,
+    "nome": "Girlane da Silva Gomes",
+    "email": "silva.girlane@aluno.uepb.edu.br",
+    "senha": "629d2ebd07f546b74cb0bbfd9f463642:c9fc1815ca531304174b1987845b6ba64a4b851fe0b217bb63ece31ef6161c1e26bdd8b2827098e8469ea8953a31046314f9642d0f9f7cb6d39a789aedd829c7",
+    "papel": "cliente",
+    "aceitouPoliticaEm": null
+  }
+]
